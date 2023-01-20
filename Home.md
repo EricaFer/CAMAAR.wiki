@@ -22,7 +22,7 @@ Agora, no banco de dados, o usuário está relacionado as suas respostas no ques
 
 **_3. Tirar da view_**<br>
 
-Atualmente, um professor ou coordenador, ao acessar a página de relatório de um questionário, consegue visualizar quem respondeu questionário e quais foram suas respostas.
+Atualmente, um professor ou coordenador, ao acessar a página de relatório de um questionário, consegue visualizar quem respondeu o questionário e quais foram suas respostas.
 
 ### Quem ficou responsável por cada funcionalidade? 
 ### Qual a política de branching utilizada pelo grupo? 
