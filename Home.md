@@ -4,15 +4,24 @@ Welcome to the CAMAAR wiki!
 - Davi Parturi - 
 - Maria Clara Mendes Gonçalves - 19/0100168 
 - Maria Eduarda Carvalho - 
-- Erica Ferreira - 
+- Erica da Cunha Ferreira - 221038417
 
 ### Quem fez o papel de Scrum Master? E de Product Owner? 
-- Erica Ferreira - Scrum Master   
+- Erica da Cunha Ferreira - Scrum Master   
 - Davi Parturi - Product Owner   
 
 ### Quais funcionalidades serão desenvolvidas? Quais serão as regras de negócio para cada funcionalidade?   
- 
+
+**_1. Remover a relação questionário_**
+
+Agora, no banco de dados, o usuário está relacionado as suas respostas no questionário. Isto possibilita saber o que acada usuário respondeu, o que não é desejado, uma vez que o questionário deveria ser anônimo.
+
+**_2. Armazenar quais questionários o usuário respondeu_**<br>
+
   Atualmente, as respostas dos questionários não são anônimas. A tarefa do grupo é fazer com que não seja possível identificar qual aluno respondeu cada questionário, sem permitir, no entanto, que um aluno possa responder duas vezes o mesmo questionário. 
+
+**_3. Tirar da view_**<br>
+
 
 ### Quem ficou responsável por cada funcionalidade? 
 ### Qual a política de branching utilizada pelo grupo? 
