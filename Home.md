@@ -10,8 +10,7 @@ Welcome to the CAMAAR wiki!
 - Erica Ferreira - Scrum Master   
 - Davi Parturi - Product Owner   
 
-### Quais funcionalidades serão desenvolvidas? Quais serão as regras de
-negócio para cada funcionalidade?   
+### Quais funcionalidades serão desenvolvidas? Quais serão as regras de negócio para cada funcionalidade?   
  
   Atualmente, as respostas dos questionários não são anônimas. A tarefa do grupo é fazer com que não seja possível identificar qual aluno respondeu cada questionário, sem permitir, no entanto, que um aluno possa responder duas vezes o mesmo questionário. 
 
