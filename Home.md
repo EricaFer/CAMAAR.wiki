@@ -8,7 +8,7 @@ Welcome to the CAMAAR wiki!
 
 ### Quem fez o papel de Scrum Master? E de Product Owner? 
 - Erica da Cunha Ferreira - Scrum Master   
-- Davi Parturi - Product Owner   
+- Davi Paturi - Product Owner   
 
 ### Quais funcionalidades serão desenvolvidas? Quais serão as regras de negócio para cada funcionalidade?  
 
