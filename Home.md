@@ -6,7 +6,7 @@ Welcome to the CAMAAR wiki!
 - Maria Eduarda Carvalho - 
 - Erica Ferreira - 
 
-● Quem fez o papel de Scrum Master? E de Product Owner?
+● Quem fez o papel de Scrum Master? E de Product Owner? // 
   Erica Ferreira - Scrum Master
   Davi Parturi - Product Owner
 ● Quais funcionalidades serão desenvolvidas? Quais serão as regras de
