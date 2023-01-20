@@ -2,9 +2,9 @@ Welcome to the CAMAAR wiki!
 
 ## Alunos
 - Davi Parturi - 
+- Erica da Cunha Ferreira - 221038417
 - Maria Clara Mendes Gonçalves - 19/0100168 
 - Maria Eduarda Carvalho - 
-- Erica da Cunha Ferreira - 221038417
 
 ### Quem fez o papel de Scrum Master? E de Product Owner? 
 - Erica da Cunha Ferreira - Scrum Master   
