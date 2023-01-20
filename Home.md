@@ -5,14 +5,14 @@ Welcome to the CAMAAR wiki!
 - Maria Clara Mendes Gonçalves - 19/0100168
 - Maria Eduarda Carvalho - 
 - Erica Ferreira - 
-
-● Quem fez o papel de Scrum Master? E de Product Owner \
+\ \
+● Quem fez o papel de Scrum Master? E de Product Owner \ 
   Erica Ferreira - Scrum Master \
-  Davi Parturi - Product Owner \
+  Davi Parturi - Product Owner \ \
 ● Quais funcionalidades serão desenvolvidas? Quais serão as regras de
-negócio para cada funcionalidade? \
-  Atualmente, as respostas dos questionários não são anônimas. A tarefa do grupo é fazer com que não seja possível identificar qual aluno respondeu cada questionário, sem permitir, no entanto, que um aluno possa responder duas vezes o mesmo questionário. \
+negócio para cada funcionalidade? \ 
+  Atualmente, as respostas dos questionários não são anônimas. A tarefa do grupo é fazer com que não seja possível identificar qual aluno respondeu cada questionário, sem permitir, no entanto, que um aluno possa responder duas vezes o mesmo questionário. \ \
 ● Quem ficou responsável por cada funcionalidade? \
-  \
+  
 ● Qual a política de branching utilizada pelo grupo? \
   
