@@ -34,7 +34,7 @@ Atualmente, um professor ou coordenador, ao acessar a página de relatório de u
 **_3. Tirar da view_**<br>
 
 - Cenário Triste: Maria Eduarda Carvalho
-- Cenário Feliz: Davi Parturi
+- Cenário Feliz: Davi Paturi
  
 ### Qual a política de branching utilizada pelo grupo? 
 
