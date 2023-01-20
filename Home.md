@@ -10,7 +10,7 @@ Welcome to the CAMAAR wiki!
 - Erica da Cunha Ferreira - Scrum Master   
 - Davi Parturi - Product Owner   
 
-### Quais funcionalidades serão desenvolvidas? Quais serão as regras de negócio para cada funcionalidade?   
+### Quais funcionalidades serão desenvolvidas? Quais serão as regras de negócio para cada funcionalidade?  
 
 **_1. Remover a relação questionário_**
 
@@ -24,5 +24,18 @@ Agora, no banco de dados, o usuário está relacionado as suas respostas no ques
 
 Atualmente, um professor ou coordenador, ao acessar a página de relatório de um questionário, consegue visualizar quem respondeu o questionário e quais foram suas respostas.
 
-### Quem ficou responsável por cada funcionalidade? 
+ ### Quem ficou responsável por cada funcionalidade?
+
+**_2. Armazenar quais questionários o usuário respondeu_**<br>
+
+- Cenário Triste: Maria Clara Mendes Gonçalves
+- Cenário Feliz: Erica da Cunha Ferreira
+
+**_3. Tirar da view_**<br>
+
+- Cenário Triste: Maria Eduarda Carvalho
+- Cenário Feliz: Davi Parturi
+ 
 ### Qual a política de branching utilizada pelo grupo? 
+
+Foi decidido que seria criado um branch por feature que depois seria feito um pull request para a branch da sprint (branch `sprint-1`).
