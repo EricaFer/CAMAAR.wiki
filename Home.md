@@ -1,7 +1,7 @@
 Welcome to the CAMAAR wiki!
 
 ## Alunos
-- Davi Parturi - 200016784
+- Davi Paturi - 200016784
 - Erica da Cunha Ferreira - 221038417
 - Maria Clara Mendes Gonçalves - 190100168 
 - Maria Eduarda Carvalho - 190092556
