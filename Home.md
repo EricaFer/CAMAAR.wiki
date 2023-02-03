@@ -39,3 +39,14 @@ Atualmente, um professor ou coordenador, ao acessar a página de relatório de u
 ### Qual a política de branching utilizada pelo grupo? 
 
 Foi decidido que seria criado um branch por feature que depois seria feito um pull request para a branch da sprint (branch `sprint-1`).
+
+## Sprint 2
+
+### Quem ficou responsável por cada funcionalidade?
+
+- Remover a relação questionário: Maria Clara
+- Armazenar quais questionários o usuário respondeu - Davi
+- Tirar da view - Maria Eduarda
+- Testes (RSpec) - Erica
+- Kanban - Erica
+- Wiki - Erica
