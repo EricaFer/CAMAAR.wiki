@@ -1,16 +1,44 @@
-Welcome to the CAMAAR wiki!
-
 ## Alunos
 - Davi Paturi - 200016784
 - Erica da Cunha Ferreira - 221038417
 - Maria Clara Mendes Gonçalves - 190100168 
 - Maria Eduarda Carvalho - 190092556
 
+<hr>
+
+### Quem ficou responsável por cada funcionalidade?
+
+- Teste (Remover a relação questionário): Maria Clara
+- Teste (Armazenar quais questionários o usuário respondeu): Davi
+- Teste (Tirar da view): Maria Eduarda
+- Wiki e documentação: Erica
+
+## Sprint 3
+|                                               | Pré-refatoração   | Pós-refatoração |
+|-----------------------------------------------|-------------------|-----------------|
+| Complexidade ciclomática                      |      X      |    96.03%       |
+| ABC Score                                     |         X        |        95.87%      |
+| Cobertura dos testes (RSpec)                  |     16.29%        |        24.43%   |
+| Happy Path e Sad Path nas features do Cucumber|         X         |        X        |
+
+<hr>
+
+## Sprint 2
+### Quem ficou responsável por cada funcionalidade?
+
+- Remover a relação questionário: Maria Clara
+- Armazenar quais questionários o usuário respondeu - Davi
+- Tirar da view - Maria Eduarda
+- Testes (RSpec) - Erica
+- Kanban - Erica
+- Wiki - Erica
+
+<hr>
+
+## Sprint 1
 ### Quem fez o papel de Scrum Master? E de Product Owner? 
 - Erica da Cunha Ferreira - Scrum Master   
 - Davi Paturi - Product Owner   
-
-## Sprint 1
 
 ### Quais funcionalidades serão desenvolvidas? Quais serão as regras de negócio para cada funcionalidade?  
 
@@ -41,14 +69,3 @@ Atualmente, um professor ou coordenador, ao acessar a página de relatório de u
 ### Qual a política de branching utilizada pelo grupo? 
 
 Foi decidido que seria criado um branch por feature que depois seria feito um pull request para a branch da sprint (branch `sprint-1`).
-
-## Sprint 2
-
-### Quem ficou responsável por cada funcionalidade?
-
-- Remover a relação questionário: Maria Clara
-- Armazenar quais questionários o usuário respondeu - Davi
-- Tirar da view - Maria Eduarda
-- Testes (RSpec) - Erica
-- Kanban - Erica
-- Wiki - Erica
